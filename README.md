@@ -31,7 +31,7 @@
 | 作者    | Meowco                      |
 | 中文作者名 | 喵可酱QAQ                      |
 | 日文作者名 | ねこかわ                        |
-| 版本    | Version 0.021               |
+| 版本    | Version 0.022               |
 | 字体格式  | TrueType Font（TTF）          |
 | 制作软件  | High-Logic FontCreator 15.0 |
 | 字体类型  | Light（细体）                   |
